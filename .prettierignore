@@ -1,4 +1,2 @@
-.cache
-package.json
+dist
 package-lock.json
-public

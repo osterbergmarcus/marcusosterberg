@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Marcus Österberg, Engineering Manager at TeleClinic</title>
+    <meta
+      name="description"
+      content="Marcus Österberg is an engineering manager at TeleClinic in Germany and a software engineer who speaks and writes about engineering teams, React Native, and JavaScript."
+    />
+    <meta name="theme-color" content="#eee8d5" />
+    <link rel="canonical" href="https://www.marcusosterberg.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.marcusosterberg.com/" />
+    <meta property="og:title" content="Marcus Österberg" />
+    <meta
+      property="og:description"
+      content="Marcus Österberg is an engineering manager at TeleClinic in Germany and a software engineer who speaks and writes about engineering teams, React Native, and JavaScript."
+    />
+    <meta
+      property="og:image"
+      content="https://www.marcusosterberg.com/marcus-osterberg.jpg"
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:creator" content="@osterbergmarcus" />
+    <link rel="icon" type="image/jpeg" href="/marcus-osterberg.jpg" />
+    <link rel="apple-touch-icon" href="/marcus-osterberg.jpg" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://www.marcusosterberg.com/",
+        "mainEntity": {
+          "@type": "Person",
+          "@id": "https://www.marcusosterberg.com/#marcus",
+          "name": "Marcus Österberg",
+          "alternateName": "Marcus Osterberg",
+          "url": "https://www.marcusosterberg.com/",
+          "image": "https://www.marcusosterberg.com/marcus-osterberg.jpg",
+          "jobTitle": "Engineering Manager",
+          "description": "Engineering manager and software engineer, originally from Sweden and living in Germany.",
+          "homeLocation": { "@type": "Country", "name": "Germany" },
+          "worksFor": {
+            "@type": "Organization",
+            "name": "TeleClinic",
+            "url": "https://www.teleclinic.com"
+          },
+          "knowsAbout": [
+            "Engineering management",
+            "Remote leadership",
+            "DORA metrics",
+            "React Native",
+            "JavaScript",
+            "Elixir",
+            "BEAM"
+          ],
+          "sameAs": [
+            "https://www.linkedin.com/in/marcus-j-%C3%B6sterberg-3840a5189/",
+            "https://github.com/osterbergmarcus",
+            "https://x.com/osterbergmarcus",
+            "https://medium.com/@osterberg",
+            "https://www.youtube.com/@osterbergmarcus",
+            "https://codepen.io/osterbergmarcus"
+          ]
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-paper text-lg leading-relaxed text-ink">
+    <header
+      class="border-b border-line bg-panel px-6 py-12 text-center sm:py-18"
+    >
+      <div class="mx-auto max-w-2xl">
+        <fieldset
+          class="mb-10 flex flex-wrap justify-center gap-x-1 gap-y-1 font-mono text-sm"
+        >
+          <legend class="sr-only">Color theme</legend>
+          <span aria-hidden="true" class="w-full text-ink sm:w-auto sm:pr-1"
+            >:colorscheme</span
+          ><label
+            class="cursor-pointer px-2 text-subtle hover:text-highlight has-checked:bg-highlight has-checked:text-panel has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-accent"
+            ><input
+              type="radio"
+              name="theme"
+              id="solarized"
+              value="solarized"
+              checked
+              autocomplete="off"
+              class="sr-only"
+            />solarized</label
+          ><label
+            class="cursor-pointer px-2 text-subtle hover:text-highlight has-checked:bg-highlight has-checked:text-panel has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-accent"
+            ><input
+              type="radio"
+              name="theme"
+              id="dracula"
+              value="dracula"
+              autocomplete="off"
+              class="sr-only"
+            />dracula</label
+          ><label
+            class="cursor-pointer px-2 text-subtle hover:text-highlight has-checked:bg-highlight has-checked:text-panel has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-accent"
+            ><input
+              type="radio"
+              name="theme"
+              id="gruvbox"
+              value="gruvbox"
+              autocomplete="off"
+              class="sr-only"
+            />gruvbox</label
+          >
+        </fieldset>
+        <script>
+          // Remember the chosen theme. Runs here so a saved theme applies before first paint.
+          {
+            const themes = document.querySelectorAll('input[name=theme]')
+            const updateBrowserBar = () => {
+              document.querySelector('meta[name=theme-color]').content =
+                getComputedStyle(document.documentElement)
+                  .getPropertyValue('--color-panel')
+                  .trim()
+            }
+            try {
+              const saved = localStorage.getItem('theme')
+              for (const theme of themes)
+                if (theme.value === saved) theme.checked = true
+            } catch {}
+            updateBrowserBar()
+            for (const theme of themes) {
+              theme.addEventListener('change', () => {
+                try {
+                  localStorage.setItem('theme', theme.value)
+                } catch {}
+                updateBrowserBar()
+              })
+            }
+          }
+        </script>
+        <img
+          src="/marcus-osterberg.jpg"
+          width="128"
+          height="128"
+          alt="Marcus Österberg"
+          class="mx-auto mb-6 size-32 rounded-full ring-2 ring-highlight ring-offset-4 ring-offset-panel"
+        />
+        <h1 class="mb-2 text-3xl font-extrabold tracking-tight">
+          Marcus Österberg
+        </h1>
+        <p class="text-balance text-highlight">
+          Snowboarder by day, builder by night.
+        </p>
+        <p class="text-balance text-subtle">
+          I am an
+          <a href="#engineer"
+            >engineering manager at TeleClinic, software engineer</a
+          >, <a href="#talks">conference speaker</a>, and
+          <a href="#writing">writer</a>.
+        </p>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-2xl px-6 py-12">
+      <p>
+        I'm originally from Sweden and currently live in Germany. I write about
+        Elixir and the BEAM on <a href="https://x.com/osterbergmarcus">X</a>. My
+        older articles are on
+        <a href="https://medium.com/@osterberg">Medium</a>, and you can also
+        find me on
+        <a href="https://www.linkedin.com/in/marcus-j-%C3%B6sterberg-3840a5189/"
+          >LinkedIn</a
+        >, <a href="https://github.com/osterbergmarcus">GitHub</a>,
+        <a href="https://www.youtube.com/@osterbergmarcus">YouTube</a>, and
+        <a href="https://codepen.io/osterbergmarcus">CodePen</a>.
+      </p>
+
+      <h2 id="engineer">Engineering manager and software engineer</h2>
+      <p>
+        I'm an engineering manager at
+        <a href="https://www.teleclinic.com">TeleClinic</a>, a German
+        telemedicine company, where I'm helping modernize health care in
+        Germany. I like growing and scaling engineering teams, and I have
+        experience leading remotely and developing high-performing teams.
+      </p>
+      <p>
+        I'm a former IT consultant turned self-taught software engineer, with 20
+        years in the industry. I used to do mobile app development at
+        <a href="https://www.internations.org">InterNations</a>, and I really
+        care about good UX.
+      </p>
+      <p>
+        I also helped a team of researchers at
+        <a href="https://web.mit.edu">MIT</a> develop an Android app that uses
+        NFC to measure household water consumption habits in developing
+        countries. Read more in
+        <a href="https://lemelson.mit.edu/award-winners/natasha-wright"
+          >MIT's profile of researcher Natasha Wright</a
+        >.
+      </p>
+
+      <h2 id="talks">Talks and interviews</h2>
+      <p>
+        In
+        <a href="https://www.youtube.com/watch?v=yp-Ln9uCQEg"
+          >DORA Metrics for Engineering Managers</a
+        >
+        (2023), I talk about how to use metrics in engineering teams. At
+        code.talks 2019, I spoke about building
+        <a href="https://www.youtube.com/watch?v=eor_4s2iZnU"
+          >mobile applications with JavaScript</a
+        >.
+      </p>
+      <p>
+        I was also interviewed about switching careers for
+        <a
+          href="https://www.codesubmit.com/blog/software-engineering-career-switch"
+          >An Anecdotal Guide to Pivoting Into Software Engineering</a
+        >
+        (CodeSubmit, 2022).
+      </p>
+
+      <h2 id="writing">Writing</h2>
+      <p>
+        I've written about hiring, React Native, and JavaScript fundamentals.
+      </p>
+      <ul class="divide-y divide-line">
+        <li class="flex items-baseline justify-between gap-6 py-2">
+          <a
+            href="https://medium.com/@Osterberg/guide-to-hire-a-react-developer-170b19f320f6"
+            >Guide To Hire A React Developer</a
+          ><time
+            datetime="2020-09-18"
+            class="text-base text-subtle tabular-nums"
+            >2020</time
+          >
+        </li>
+        <li class="flex items-baseline justify-between gap-6 py-2">
+          <a
+            href="https://medium.com/@Osterberg/native-vs-react-native-8854abbee0b5"
+            >Native vs React Native: The Similarities And Differences</a
+          ><time
+            datetime="2020-02-06"
+            class="text-base text-subtle tabular-nums"
+            >2020</time
+          >
+        </li>
+        <li class="flex items-baseline justify-between gap-6 py-2">
+          <a
+            href="https://medium.com/@Osterberg/react-component-renders-too-often-2917daabcf5"
+            >Why Does React Components Re-Render</a
+          ><time
+            datetime="2019-02-02"
+            class="text-base text-subtle tabular-nums"
+            >2019</time
+          >
+        </li>
+        <li class="flex items-baseline justify-between gap-6 py-2">
+          <a
+            href="https://medium.com/@Osterberg/react-native-performance-optimization-and-profiling-5b586e9018f8"
+            >React Native Performance Optimization and Profiling</a
+          ><time
+            datetime="2018-03-24"
+            class="text-base text-subtle tabular-nums"
+            >2018</time
+          >
+        </li>
+        <li class="flex items-baseline justify-between gap-6 py-2">
+          <a
+            href="https://medium.com/@Osterberg/oneyearwithjavascript-d55ffcf89d3d"
+            >JavaScript Concepts For Beginners</a
+          ><time
+            datetime="2016-09-13"
+            class="text-base text-subtle tabular-nums"
+            >2016</time
+          >
+        </li>
+        <li class="flex items-baseline justify-between gap-6 py-2">
+          <a href="https://medium.com/@Osterberg/can-i-callback-32e188015b85"
+            >JavaScript Higher-order Functions</a
+          ><time
+            datetime="2016-05-10"
+            class="text-base text-subtle tabular-nums"
+            >2016</time
+          >
+        </li>
+        <li class="flex items-baseline justify-between gap-6 py-2">
+          <a
+            href="https://medium.com/@Osterberg/which-context-is-this-47fdb20650d2"
+            >JavaScript This Keyword Explained</a
+          ><time
+            datetime="2016-05-05"
+            class="text-base text-subtle tabular-nums"
+            >2016</time
+          >
+        </li>
+        <li class="flex items-baseline justify-between gap-6 py-2">
+          <a
+            href="https://medium.com/@Osterberg/prototypes-is-a-scary-word-f3376a9dce4c"
+            >JavaScript Prototypes For Beginners</a
+          ><time
+            datetime="2016-04-29"
+            class="text-base text-subtle tabular-nums"
+            >2016</time
+          >
+        </li>
+        <li class="flex items-baseline justify-between gap-6 py-2">
+          <a
+            href="https://medium.com/@Osterberg/closures-are-awesome-and-confusing-772845522531"
+            >JavaScript Closure Example</a
+          ><time
+            datetime="2016-04-26"
+            class="text-base text-subtle tabular-nums"
+            >2016</time
+          >
+        </li>
+      </ul>
+    </main>
+
+    <footer
+      class="border-t border-line bg-panel px-6 py-8 text-center text-sm text-subtle"
+    >
+      Marcus Österberg
+    </footer>
+  </body>
+</html>

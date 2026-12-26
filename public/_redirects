@@ -1,0 +1,9 @@
+# Pages from the old Gatsby site
+/about / 301
+/about/ / 301
+/notes / 301
+/notes/ / 301
+/using-typescript / 301
+/using-typescript/ / 301
+/firebase-chat/* / 301
+/vuejs-todo/* / 301
